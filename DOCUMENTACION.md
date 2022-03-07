@@ -8,8 +8,12 @@
      además aparece en rojo y en información encontramos que es una petición a geronimo.malware (un nombre algo extraño).</li>
      <li>Lo primero que se me ocurre es filtrar dicho paquete por su id de transacción y así solo mostrar los paquetes con dicho ID. Además de añadir una 
      columna para ver el tiempo de respuesta de los paquetes. Como resultado se muestran dos paquetes que se han intercambiado información a través del 
-      DNS.</li>
-     <li>Observado las direcciones IP encontramos estas dos: 127.0.0.1 y 127.0.0.53.
+     DNS.</li>
+     <li>Observado las direcciones IP encontramos estas dos: 127.0.0.1 y 127.0.0.53. La primera dirección es una dirección local, esta dirección también 
+     se llama IP de loopback o bucle reverso, ya que permite utilizar herramientas TCP/IP apuntando a sí misma, es decir, modo local. 
+     La segunda dirección es la dirección del solucionador de stub de almacenamiento en caché local.
+     </li>
+     <li>El primer paquete con IP 127.0.0.1
      </li>
  </ol>
 
