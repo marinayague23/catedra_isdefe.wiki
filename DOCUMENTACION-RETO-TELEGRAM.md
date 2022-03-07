@@ -3,7 +3,7 @@
  <p>Tras la descarga del archivo rar proporcionado por los profesores y la descompresión del mismo, se realizan diferentes acciones:</p>
  <ol>
      <li>Se observa la presencia de un archivo .pcapng y un txt. De primeras, la extensión .pcapng no la conozco, pero investigando sobre ella encuentro 
-     que es un archivo que contiene datos capturados a través de una red, y que se puede abrir con Wireshark.Enel segundo archivo, de extensión txt (texto) encuentro la primera flag que es, flag{buen_comienzo} </li>
+     que es un archivo que contiene datos capturados a través de una red, y que se puede abrir con Wireshark.En el segundo archivo, de extensión txt (texto) encuentro la primera flag que es, flag{buen_comienzo} </li>
      <li>Tras abrir el archivo con Wireshark, a primera vista encontramos diferentes paquetes, uno marcado en rojo que seguramente contenga un error. Pero 
       como lo que hay que encontrar son los flags, me salta uno a la vista, en concreto el 10, que en 
       información nos dice que es una imagen.</li>
