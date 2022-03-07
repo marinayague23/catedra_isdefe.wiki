@@ -10,6 +10,8 @@
      <li>Para saber cuál es la imagen, lo que hago es pinchar sobre el paquete, y en los detalles del paquete, en encapsulated multipart nos da el formato 
        de la imagen, que es jfif/jpeg, y dentro encontramos JPEG file interchange format que pinchando ahí y extrayendo la secuencia de bytes, y poniendo 
        al archivo .jpeg encontramos una imagen con el flag: flag{welcome_to_stego} </li>
+     <li>No sé si otro flag escondido podría ser en el mismo paquete, el 10, en la información, al covertir la información hexadecimal 7bsigue_asi7d a 
+     código ASCII encontramos el flag{sigue_así}</li>
 
  </ol>
 
