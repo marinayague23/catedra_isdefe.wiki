@@ -12,6 +12,7 @@
        al archivo .jpeg encontramos una imagen con el flag: flag{welcome_to_stego} </li>
      <li>No sé si otro flag escondido podría ser en el mismo paquete, el 10, en la información, al covertir la información hexadecimal 7bsigue_asi7d a 
      código ASCII encontramos el flag{sigue_así}</li>
+     <li> Respecto al paquete númeor 14 HTTP/1.0 200 OK simplemente es un mensaje de confirmación, es decir, que la solicitud ha tenido éxito. </li>
 
  </ol>
 
