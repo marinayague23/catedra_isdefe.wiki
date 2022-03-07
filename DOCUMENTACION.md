@@ -7,7 +7,7 @@
      <li>Tras abrir el archivo con Wireshark, a primera vista encontramos diferentes paquetes, uno marcado en rojo que seguramente contenga un error. Pero 
       como lo que hay que encontrar son los flags, me salta uno a la vista, en concreto el 10, que en 
       información nos dice que es una imagen.</li>
-     <li>Para saber cuál es la imagen lo que hago es pinchar sobre el paquete, y en los detalles del paquete, en encapsulated multipart nos da el formato 
+     <li>Para saber cuál es la imagen, lo que hago es pinchar sobre el paquete, y en los detalles del paquete, en encapsulated multipart nos da el formato 
        de la imagen, que es jfif/jpeg, y dentro encontramos JPEG file interchange format que pinchando ahí y extrayendo la secuencia de bytes, y poniendo 
        al archivo .jpeg encontramos una imagen con el flag: flag{welcome_to_stego} </li>
 
