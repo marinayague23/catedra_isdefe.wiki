@@ -13,7 +13,9 @@
      se llama IP de loopback o bucle reverso, ya que permite utilizar herramientas TCP/IP apuntando a sí misma, es decir, modo local. 
      La segunda dirección es la dirección del solucionador de stub de almacenamiento en caché local.
      </li>
-     <li>El primer paquete con IP 127.0.0.1
-     </li>
+     <li>Llegados a este punto no encuentro más información así que quito todos los filtros empleados. Informándome más sobre los flags encuentro y 
+     descargo un filtro llamado TCP flags y que muestra lo siguiente:</li>
+![image](https://user-images.githubusercontent.com/96247119/157042335-1cfe085c-4c66-4f6d-a896-551253863228.png)
+
  </ol>
 
